@@ -1025,5 +1025,33 @@
         "a": "Por limpieza gasta menos: una aspiradora de 700 W durante 30 minutos consume 0,35 kWh, frente a unos 0,1 kWh del robot. Pero el robot suele usarse a diario y su base está siempre enchufada, así que al cabo del año los consumos pueden quedar parecidos."
       }
     ]
+  },
+  {
+    "slug": "almohadilla-electrica", "art": "una", "nombre": "almohadilla eléctrica", "cat": "climatizacion", "modo": "potencia",
+    "emoji": "🩹",
+    "wMin": 50, "wTyp": 100, "wMax": 100, "factor": 0.7, "horas": 1.5, "dias": 150,
+    "fecha": "2026-11-29",
+    "compra": "almohadilla eléctrica con apagado automático",
+    "intro": "Una almohadilla eléctrica o térmica para espalda, cuello o vientre tiene entre 50 y 100 W de potencia, y la gran mayoría de modelos corrientes se queda en 100 W. Casi todas se apagan solas a los 90 minutos, así que una sesión completa consume como mucho 0,15 kWh, menos que encender un secador de pelo cinco minutos.",
+    "factores": [
+      "El nivel de temperatura: en el máximo la resistencia trabaja casi sin pausa y en los niveles bajos el regulador la va cortando, por eso la carga media queda por debajo de la potencia nominal.",
+      "La duración de cada sesión: con el apagado automático a los 90 minutos el gasto por uso tiene un techo, pero volver a encenderla justo después lo duplica.",
+      "El tamaño: las almohadillas pequeñas de cuello o lumbares rondan los 50 o 60 W y las grandes para toda la espalda llegan a 100 W."
+    ],
+    "consejos": [
+      "Empieza en el nivel alto unos minutos y baja al medio o al bajo: el calor se nota igual y la resistencia trabaja menos tiempo.",
+      "Tápala con una manta o úsala sentado en el sofá con ropa encima; así retiene el calor y no hace falta subir el nivel.",
+      "Si solo quieres calentar la cama, enciéndela 15 o 20 minutos antes de acostarte y apágala al meterte, en lugar de dejarla toda la noche."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto gasta una almohadilla eléctrica por hora?",
+        "a": "Como máximo lo que indica su potencia: 0,1 kWh por hora en un modelo de 100 W y 0,05 kWh en uno de 50 W. En los niveles medio y bajo el consumo real es menor porque la resistencia no está encendida todo el rato."
+      },
+      {
+        "q": "¿Gasta más una almohadilla eléctrica o una manta eléctrica?",
+        "a": "Suelen tener potencias parecidas, de 50 a 150 W en las mantas y de 50 a 100 W en las almohadillas. La diferencia está en el uso: la almohadilla se usa en sesiones cortas que se cortan solas a los 90 minutos, mientras que la manta se deja muchas veces encendida más tiempo para calentar la cama."
+      }
+    ]
   }
 ]
