@@ -93,12 +93,12 @@ function Prod([string]$e, [string]$t, [string]$s, [string]$q) {
   return '<a class="tile prod" rel="sponsored nofollow noopener" target="_blank" href="' + $u + '"><span class="emo" aria-hidden="true">' + $e + '</span><span class="tile-t">' + (Esc $t) + '</span><span class="tile-s">' + (Esc $s) + '</span><span class="tile-n">' + $cfg.textos.tiendaVer + ' &rarr;</span></a>'
 }
 # Affiliate product grid: optional first card, the consumption meter, then the list for $key (a category slug or 'general').
-function Tienda([string]$key, [string]$first) {
+function Tienda([string]$key, [string]$first, [int]$max = 2) {
   if (-not $amzTag) { return '' }
   $h = $first + (Prod '&#128268;' ([string]$cfg.textos.tiendaMedidorT) ([string]$cfg.textos.tiendaMedidorS) ([string]$cfg.textos.amazonMedidorBusqueda))
   $lista = $cfg.tienda.$key
   if (-not $lista) { $lista = $cfg.tienda.general }
-  foreach ($p in $lista) { $h += (Prod ([string]$p.e) ([string]$p.t) ([string]$p.s) ([string]$p.q)) }
+  foreach ($p in @($lista | Select-Object -First $max)) { $h += (Prod ([string]$p.e) ([string]$p.t) ([string]$p.s) ([string]$p.q)) }
   return '<section class="tienda"><h2>' + $cfg.textos.tiendaTitulo + '</h2><div class="tiles prods">' + $h + '</div><p class="note">' + $cfg.textos.amazonAviso + '</p></section>'
 }
 
@@ -259,10 +259,13 @@ foreach ($a in $aparatos) {
   }
   $factores = ''; foreach ($x in $a.factores) { $factores += '<li>' + (Esc $x) + '</li>' }
   $consejos = ''; foreach ($x in $a.consejos) { $consejos += '<li>' + (Esc $x) + '</li>' }
-  $amazon = ''; $amazonTop = ''
-  if ($amzTag) { $amazonTop = '<p class="buy-top"><a class="btn" rel="sponsored nofollow noopener" target="_blank" href="https://www.amazon.es/s?k=' + [uri]::EscapeDataString([string]$a.compra) + '&amp;tag=' + $amzTag + '">&#128722; ' + (Esc (T 'amazonTop' @{ nombre = $a.nombre })) + '</a><small>' + $cfg.textos.amazonTopNota + '</small></p>' }
+  $amazon = ''; $extra = ''; $fuentes = ''
+  # Optional per-appliance content: extra = [{t, p}] sections, fuentes = [{t, u}] source links.
+  foreach ($x in @($a.extra)) { if ($x) { $extra += '<section><h2>' + (Esc $x.t) + '</h2><p>' + (Esc $x.p) + '</p></section>' } }
+  foreach ($x in @($a.fuentes)) { if ($x) { if ([string]$x.u -notmatch '^https://') { throw "fuente sin https en $($a.slug)" }; $fuentes += '<li><a rel="noopener" href="' + (Esc $x.u) + '">' + (Esc $x.t) + '</a></li>' } }
+  if ($fuentes) { $fuentes = '<section><h2>Fuentes</h2><ul>' + $fuentes + '</ul></section>' }
   if ($amzTag) {
-    $amazon = Tienda $cat.slug (Prod (Emo $a) (T 'tiendaAparatoT' @{ nombre = $a.nombre }) ([string]$cfg.textos.tiendaAparatoS) ([string]$a.compra))
+    $amazon = Tienda $cat.slug (Prod (Emo $a) (T 'tiendaAparatoT' @{ nombre = $a.nombre }) ([string]$cfg.textos.tiendaAparatoS) ([string]$a.compra)) 0
   }
   $posA = 0; for ($i = 0; $i -lt $ordenAll.Count; $i++) { if ($ordenAll[$i].slug -eq $a.slug) { $posA = $i + 1 } }
   $medidor = '<div class="meter"><div class="meter-top"><span>' + $cfg.textos.medidorTitulo + '</span><strong>' + (T 'medidorPuesto' @{ pos = $posA; total = $ordenAll.Count }) + '</strong></div>' + (Bar $ty.eurAno) + '<p class="note">' + (T 'medidorNota' @{ maxNombre = (Esc $ordenAll[0].nombre) }) + '</p></div>'
@@ -278,7 +281,7 @@ foreach ($a in $aparatos) {
     bread = $cr.html; catSlug = $cat.slug; catNombre = (Esc $cat.nombre); h1 = (Esc $h1); respuesta = $respuesta
     fechaIso = $a.fecha; fecha = (FechaLarga $a.fecha); calc = (CalcHtml $a ''); nombreCap = (Esc (Cap $a.nombre)); nombre = (Esc $a.nombre)
     colPot = $colPot; unidad = $unidad; tabla = $tabla; nota = $nota; intro = (Esc $a.intro); factores = $factores
-    formula = $formula; cargaNota = $cargaNota; consejos = $consejos; amazon = $amazon; amazonTop = $amazonTop; tarifas = (Tarifas); faq = (FaqHtml $a.faq); relacionados = $rel; medidor = $medidor; catIcon = (Icon $cat.slug); emoji = (Emo $a); art = $a.art
+    formula = $formula; cargaNota = $cargaNota; consejos = $consejos; amazon = $amazon; extra = $extra; fuentes = $fuentes; tarifas = (Tarifas); faq = (FaqHtml $a.faq); relacionados = $rel; medidor = $medidor; catIcon = (Icon $cat.slug); emoji = (Emo $a); art = $a.art
     stats = ('<div class="stat"><span>' + $(if ($isC) { 'Por uso' } else { 'Por hora' }) + '</span><strong>' + (Eur $ty.unit) + ' &euro;</strong><small>' + $ty.pot + '</small></div><div class="stat"><span>Al mes</span><strong>' + (Eur $ty.eurMes) + ' &euro;</strong><small>' + (Kwh ($ty.kwhDia * 30)) + ' kWh</small></div><div class="stat top"><span>Al a&ntilde;o</span><strong>' + (Eur $ty.eurAno) + ' &euro;</strong><small>' + (Kwh $ty.kwhAno) + ' kWh</small></div>')
   }
   Render @{ rel = "cuanto-gasta\$($a.slug)\index.html"; title = $title; rawTitle = $true; desc = $desc; content = $content; lastmod = $a.fecha
