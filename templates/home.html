@@ -5,14 +5,20 @@
       <h1>¿Cuánto gasta cada aparato de tu casa?</h1>
       <p class="lead">Elige un aparato y mira lo que te cuesta al día, al mes y al año.</p>
       <p class="hero-links"><a class="btn" href="/cuanto-gasta/">Ver los {{total}} aparatos</a></p>
-      <ul class="hero-facts">
-        <li><strong>{{total}}</strong> aparatos</li>
-        <li><strong>Gratis</strong></li>
-        <li><strong>Sin registro</strong></li>
-      </ul>
+      <div class="hero-low">
+        <ul class="hero-facts">
+          <li><strong>{{total}}</strong> aparatos</li>
+          <li><strong>Gratis</strong></li>
+          <li><strong>Sin registro</strong></li>
+        </ul>
+        <div class="bulb">
+          <div class="bulb-view" aria-hidden="true"><span class="bulb-still">💡</span><canvas></canvas></div>
+          <p class="bulb-cap">Cuanto más gasta, más brilla: <strong><span data-bulb>0 €</span>/año</strong></p>
+        </div>
+      </div>
     </div>
     <div class="hero-stage">
-      <span class="float f1" aria-hidden="true">💡</span>
+      <span class="float f1" aria-hidden="true">🔌</span>
       <span class="float f2" aria-hidden="true">🧺</span>
       <span class="float f3" aria-hidden="true">❄️</span>
       <span class="float f4" aria-hidden="true">📺</span>
@@ -52,3 +58,5 @@
   <h2>Preguntas frecuentes</h2>
   {{faq}}
 </section>
+
+<script src="/assets/bombilla.js?v={{ver}}" defer></script>

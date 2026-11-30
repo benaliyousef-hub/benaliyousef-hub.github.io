@@ -307,7 +307,7 @@ $appData = @(foreach ($a in $alfab) {
 $first = $orden[0]
 $selector = '<label class="calc-select">Aparato<select id="aparato-select" data-initial="' + $first.slug + '"></select></label><script type="application/json" id="aparatos-data">' + ($appData | ConvertTo-Json -Depth 4 -Compress) + '</script>'
 $homeFaq = @($cfg.homeFaq | ForEach-Object { $_ })
-$homeContent = Fill $tplHome @{ calc = (CalcHtml $first $selector); ranking = $ranking; categorias = $catTiles; guias = $guiaCards; faq = (FaqHtml $homeFaq); tienda = (Tienda 'general' ''); tarifas = (Tarifas) }
+$homeContent = Fill $tplHome @{ calc = (CalcHtml $first $selector); ranking = $ranking; categorias = $catTiles; guias = $guiaCards; faq = (FaqHtml $homeFaq); tienda = (Tienda 'general' ''); tarifas = (Tarifas); ver = $ver }
 $webLd = Ld ([ordered]@{ '@context' = 'https://schema.org'; '@type' = 'WebSite'; name = $cfg.nombre; url = $site + '/'; inLanguage = 'es'; description = $cfg.lema })
 Render @{ rel = 'index.html'; title = (T 'tituloHome' @{ anio = $anio }); rawTitle = $true; desc = (T 'descHome' @{ total = $aparatos.Count }); content = $homeContent; ogType = 'website'; jsonld = ($webLd + (FaqLd $homeFaq)) }
 

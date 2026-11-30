@@ -34,6 +34,8 @@
       out('dia', eur(kd * precio)); out('kwhDia', kwh(kd));
       out('mes', eur(kd * 30 * precio)); out('kwhMes', kwh(kd * 30));
       out('ano', eur(kd * dias * precio)); out('kwhAno', kwh(kd * dias));
+      form.setAttribute('data-ano', String(kd * dias * precio));
+      try { document.dispatchEvent(new CustomEvent('vm:calc')); } catch (e) { /* old browser */ }
     }
     var s = saved();
     if (s && isFinite(parseFloat(s))) f.precio.value = s;
