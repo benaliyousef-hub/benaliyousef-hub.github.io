@@ -1053,5 +1053,33 @@
         "a": "Suelen tener potencias parecidas, de 50 a 150 W en las mantas y de 50 a 100 W en las almohadillas. La diferencia está en el uso: la almohadilla se usa en sesiones cortas que se cortan solas a los 90 minutos, mientras que la manta se deja muchas veces encendida más tiempo para calentar la cama."
       }
     ]
+  },
+  {
+    "slug": "chimenea-electrica", "art": "una", "nombre": "chimenea eléctrica", "cat": "climatizacion", "modo": "potencia",
+    "emoji": "🔥",
+    "wMin": 1000, "wTyp": 1500, "wMax": 2000, "factor": 0.6, "horas": 3, "dias": 120,
+    "fecha": "2026-11-30",
+    "compra": "chimenea eléctrica con efecto llama y termostato",
+    "intro": "Una chimenea eléctrica junta dos aparatos en uno: un calefactor de 1.000 a 2.000 W y una llama decorativa hecha con luz. Con la calefacción encendida gasta como cualquier estufa de su potencia; con solo la llama, en los modelos con LED el consumo suele quedarse entre 15 y 50 W. El cálculo de esta página corresponde al uso con calor y con el termostato cortando parte del tiempo.",
+    "factores": [
+      "Si usas calor o solo llama: es la diferencia que más pesa, porque la resistencia consume unas 30 veces más o incluso más que la luz que imita el fuego.",
+      "El nivel de potencia: la mayoría de los modelos vendidos en España tienen dos posiciones, 1.000 y 2.000 W, y pasar de una a otra duplica el gasto por hora mientras la resistencia trabaja.",
+      "El tamaño y el aislamiento del salón: en una estancia grande o abierta el termostato apenas llega a cortar y la chimenea funciona casi todo el tiempo a plena potencia."
+    ],
+    "consejos": [
+      "Cuando el salón ya esté caliente, apaga la calefacción y deja solo la llama: mantienes el ambiente con el consumo de unas pocas bombillas LED.",
+      "Empieza con 2.000 W si la habitación está fría y baja a 1.000 W en cuanto se note el calor, con el termostato en 19 o 20 grados.",
+      "No la uses como calefacción principal si tienes un split con bomba de calor en la misma estancia: deja el calor al split y la chimenea para la llama."
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto consume una chimenea eléctrica sin calor, solo con la llama?",
+        "a": "Los modelos con llama LED suelen consumir entre 15 y 50 W, es decir, de 0,015 a 0,05 kWh por hora. Los que usan otros sistemas, como el vapor de agua iluminado, pueden gastar más, y en la ficha técnica a veces aparece como consumo solo de llama. Cuatro horas con una llama de 30 W son 0,12 kWh."
+      },
+      {
+        "q": "¿Gasta más una chimenea eléctrica o un radiador de aceite?",
+        "a": "A la misma potencia y con el mismo tiempo de resistencia encendida, gastan lo mismo, porque los dos convierten cada kWh de electricidad en un kWh de calor. La chimenea suele calentar el aire más rápido con su ventilador y el radiador sigue dando calor un rato después de apagarse. La llama solo añade unos vatios."
+      }
+    ]
   }
 ]
