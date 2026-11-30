@@ -1,11 +1,12 @@
 [
   {
     "slug": "aire-acondicionado", "art": "un", "nombre": "aire acondicionado", "cat": "climatizacion", "modo": "potencia",
-    "wMin": 600, "wTyp": 1000, "wMax": 2000, "factor": 0.6, "horas": 6, "dias": 90, "fecha": "2026-11-12",
+    "extra": [ { "t": "El SEER, en kWh: de una clase D a una A+++", "p": "El SEER indica cuánto frío entrega el equipo en una temporada por cada kWh eléctrico. Para 500 kWh de frío, un aparato con SEER 3,6, el mínimo de la clase D, gasta unos 139 kWh. Con 5,1, el mínimo de A, unos 98; con 6,1, el de A++, unos 82; y con 8,5, el de A+++, unos 59 kWh. Cambiar un equipo en el mínimo de la D por uno en el mínimo de A++ recorta el gasto en torno a un 40 %; pasar de A++ a A+++ ahorra unos 23 kWh más en este ejemplo." }, { "t": "De 24 a 26 grados: la cuenta completa", "p": "El IDAE considera suficientes 26 grados en verano y calcula alrededor de un 7 % por grado. Con el uso habitual de esta página, 3,6 kWh al día, subir de 24 a 26 grados dejaría el consumo en unos 3,1 kWh: casi 0,5 kWh menos al día y unos 44 kWh menos en los 90 días de temporada." }, { "t": "Aire y ventilador a la vez", "p": "El ventilador no enfría el aire, pero Endesa estima que rebaja la sensación térmica entre 3 y 5 grados y permite subir el termostato 2 o 3. Un ventilador de techo de 40 W encendido seis horas gasta 0,24 kWh, menos de los 0,5 kWh que se ahorran al subir dos grados. El saldo es favorable, siempre que de verdad subas el termostato. Para usarlo de calefacción, consulta la página de la bomba de calor, porque en invierno las cuentas son otras." } ], "fuentes": [ { "t": "Reglamento 626/2011, anexo II: clases según SEER y SCOP (en inglés)", "u": "https://www.legislation.gov.uk/eur/2011/626/annex/II" }, { "t": "IDAE: recomendaciones de ahorro en el hogar", "u": "https://www.idae.es/ahorra-energia/recomendaciones-para-el-ahorro-energetico-en-hogares" }, { "t": "OCU: índices de eficiencia del aire acondicionado", "u": "https://www.ocu.org/vivienda-y-energia/aire-acondicionado/consejos/aire-acondicionado-indices-eficiencia" }, { "t": "Endesa: cómo ahorrar en climatización en verano", "u": "https://www.endesa.com/es/blog/blog-de-endesa/climatizacion/como-ahorrar-en-climaticacion-en-verano" } ],
+    "wMin": 600, "wTyp": 1000, "wMax": 2000, "factor": 0.6, "horas": 6, "dias": 90, "fecha": "2026-11-30",
     "compra": "aire acondicionado split inverter",
     "intro": "Un split doméstico para un salón o un dormitorio suele pedir entre 600 y 2.000 W eléctricos. Los modelos inverter no trabajan siempre al máximo: una vez alcanzada la temperatura bajan de régimen, y por eso el consumo real es bastante menor que la potencia de la etiqueta.",
     "factores": [
-      "La temperatura que marques: cada grado de menos en verano sube el consumo en torno a un 8 %.",
+      "La temperatura que marques: cada grado de menos en verano sube el consumo en torno a un 7 %, según el IDAE.",
       "El aislamiento y la orientación de la habitación, que deciden cuánto tiempo trabaja el compresor.",
       "Que sea inverter o no: los equipos antiguos de arranque y parada gastan claramente más."
     ],
@@ -21,7 +22,8 @@
   },
   {
     "slug": "calefactor", "art": "un", "nombre": "calefactor", "cat": "climatizacion", "modo": "potencia",
-    "wMin": 1000, "wTyp": 2000, "wMax": 2500, "factor": 0.8, "horas": 3, "dias": 120, "fecha": "2026-11-12",
+    "extra": [ { "t": "Veinte minutos en el baño: donde sí tiene sentido", "p": "Veinte minutos a 2.000 W son 0,67 kWh. Es un gasto alto por minuto, pero corto, y para un espacio pequeño basta. El problema aparece al usarlo de calefacción: cuatro horas en el salón, con el termostato parándolo el 20 % del tiempo, son 6,4 kWh, casi diez veces más. La OCU aconseja no tenerlo muchas horas seguidas y, en el baño, usar solo modelos preparados para zonas húmedas." }, { "t": "Cuidado con la potencia contratada", "p": "Con 3 kW contratados, un calefactor de 2.000 W deja libre solo 1 kW para el resto de la casa. La OCU pone el ejemplo del secador de pelo: los dos a la vez no caben. Tampoco caben con el horno o con la lavadora calentando agua. Si te salta la luz en invierno, baja el calefactor a 1.000 W antes de pensar en contratar más potencia." }, { "t": "Calefactor, convector o radiador de aceite", "p": "Los tres llevan una resistencia, así que a igual potencia y tiempo gastan lo mismo. Cambia el uso: según la OCU, el calefactor es rápido y ruidoso; el convector es silencioso y sirve para dormitorios, pero no suele ser apto para baños; el radiador de aceite es lento y reparte el calor de forma uniforme. Si vas a tenerlo encendido toda la tarde, el ruido y el termostato pesan más que la velocidad." } ], "fuentes": [ { "t": "OCU: ventajas y desventajas de los calefactores eléctricos", "u": "https://www.ocu.org/vivienda-y-energia/calefaccion/informe/pros-y-contras-de-los-calefactores" }, { "t": "OCU: cómo calentar tu casa si no tienes calefacción", "u": "https://www.ocu.org/vivienda-y-energia/calefaccion/consejos/calentarse-sin-calefaccion" } ],
+    "wMin": 1000, "wTyp": 2000, "wMax": 2500, "factor": 0.8, "horas": 3, "dias": 120, "fecha": "2026-11-30",
     "compra": "calefactor bajo consumo con termostato",
     "intro": "Un calefactor de aire es de los aparatos que más potencia piden en casa: lo normal son 2.000 W, lo mismo que veinte televisores encendidos a la vez. Calienta rápido, pero cada hora de uso se nota en la factura.",
     "factores": [
@@ -122,7 +124,8 @@
   },
   {
     "slug": "manta-electrica", "art": "una", "nombre": "manta eléctrica", "cat": "climatizacion", "modo": "potencia",
-    "wMin": 50, "wTyp": 100, "wMax": 150, "factor": 0.5, "horas": 4, "dias": 120, "fecha": "2026-11-21",
+    "extra": [ { "t": "Sofá o cama: no son la misma manta", "p": "La OCU da entre 60 y 120 W para las mantas de sofá y entre 80 y 150 W para las de cama. Una manta de sofá de 100 W usada dos horas a nivel medio gasta alrededor de 0,1 kWh. Taparla por completo con otra manta ayuda a retener el calor; hacerlo solo en parte puede sobrecalentar un punto y estropearla, según Beurer." }, { "t": "Precalentar la cama gasta muy poco", "p": "La OCU recomienda encenderla entre 10 y 20 minutos antes de acostarse y después bajarla o apagarla. Quince minutos a 100 W son 0,025 kWh. Dejarla ocho horas a nivel medio ronda los 0,4 kWh, unas dieciséis veces más. La OCU desaconseja tenerla toda la noche, salvo que el fabricante lo permita y en nivel bajo." }, { "t": "Qué significa el retroceso automático", "p": "Algunos calientacamas bajan solos de nivel pasado un tiempo. El Beurer UB 60, por ejemplo, pasa de los niveles 4 y 3 al 2 a las tres horas y se desconecta a las doce. Las mantas de sofá de la misma marca se apagan a las tres horas. Al comparar modelos, fíjate en ese dato: puede decidir el gasto real más que unos vatios de diferencia." } ], "fuentes": [ { "t": "OCU: mantas eléctricas, cómo elegirlas y usarlas", "u": "https://www.ocu.org/vivienda-y-energia/equipamiento-hogar/informe/mantas-electricas" }, { "t": "Beurer: mantas eléctricas, preguntas frecuentes", "u": "https://www.beurer.com/es/c/0020103/" }, { "t": "Beurer: calientacamas UB 60", "u": "https://www.beurer.com/es/p/30036/" } ],
+    "wMin": 50, "wTyp": 100, "wMax": 150, "factor": 0.5, "horas": 4, "dias": 120, "fecha": "2026-11-30",
     "compra": "manta eléctrica con temporizador",
     "intro": "Una manta eléctrica consume entre 50 y 150 W, una fracción de lo que pide cualquier calefacción. Calienta a la persona y no el aire de la habitación, por eso es una de las formas más baratas de combatir el frío.",
     "factores": [
@@ -137,7 +140,7 @@
     ],
     "faq": [
       { "q": "¿Cuántos vatios consume una manta eléctrica?", "a": "Entre 50 y 150 W a la temperatura máxima. Con el mando en una posición media, el termostato la mantiene encendida más o menos la mitad del tiempo, así que una manta de 100 W usada 4 horas gasta unos 0,2 kWh." },
-      { "q": "¿Gasta mucho una manta eléctrica toda la noche?", "a": "Muy poco. Ocho horas a nivel medio son alrededor de 0,4 kWh, unos céntimos. Aun así, por seguridad y comodidad es mejor usar el temporizador." },
+      { "q": "¿Gasta mucho una manta eléctrica toda la noche?", "a": "Muy poco. Ocho horas a nivel medio son alrededor de 0,4 kWh, unos céntimos. Aun así, la OCU desaconseja dejarla toda la noche, salvo que el fabricante lo permita y en nivel bajo." },
       { "q": "¿Compensa frente a encender la calefacción?", "a": "Si lo que quieres es estar caliente tú y no toda la casa, sí: consume unas veinte veces menos que un calefactor de 2.000 W." }
     ]
   },
@@ -708,11 +711,12 @@
   },
   {
     "slug": "estufa-electrica", "art": "una", "nombre": "estufa eléctrica", "cat": "climatizacion", "modo": "potencia", "emoji": "♨️",
-    "wMin": 400, "wTyp": 800, "wMax": 1200, "factor": 1, "horas": 3, "dias": 120, "fecha": "2026-11-13",
+    "extra": [ { "t": "Estufa o calefactor: cuál gasta menos según lo que hagas", "p": "Si estás quieto en un sillón o en la mesa de trabajo, gana la estufa: con 800 W durante dos horas gasta 1,6 kWh. Un calefactor de 2.000 W que funcione el 80 % de ese tiempo gasta 3,2 kWh, el doble, porque tiene que calentar todo el aire de la habitación. Si te mueves por la sala o sois varios, la estufa deja de compensar: el calor llega a quien tiene delante y, según la OCU, pierde mucha eficacia a partir de unos metros." }, { "t": "Mira las barras antes de comprar", "p": "No todas las barras son iguales. Hay modelos con niveles de 400 y 800 W, y otros de dos barras que van a 600 y 1.200 W. La diferencia importa: una hora en el nivel bajo son 0,4 kWh en el primero y 0,6 kWh en el segundo. La potencia de cada nivel figura en la ficha y en la placa del aparato." }, { "t": "El detalle que más se paga: no suele llevar termostato", "p": "La OCU señala que las estufas halógenas no suelen tener termostato. Eso significa que no se detienen al alcanzar una temperatura: si la dejas encendida una hora de más, consume esa hora entera a la potencia elegida. Un temporizador o la costumbre de apagarla al levantarte ahorra más que cambiar de modelo. Elige una con sistema antivuelco, que la corta si se cae." } ], "fuentes": [ { "t": "OCU: ventajas y desventajas de los calefactores eléctricos", "u": "https://www.ocu.org/vivienda-y-energia/calefaccion/informe/pros-y-contras-de-los-calefactores" }, { "t": "OCU: cómo calentar tu casa si no tienes calefacción", "u": "https://www.ocu.org/vivienda-y-energia/calefaccion/consejos/calentarse-sin-calefaccion" }, { "t": "Repsol: ficha de una estufa de cuarzo de 400 y 800 W", "u": "https://www.repsol.es/tienda/producto/estufa-cuarzo-bp-5007-blanca-orbegozo/" }, { "t": "PcComponentes: ficha de una estufa de cuarzo de 600 y 1.200 W", "u": "https://www.pccomponentes.com/orbegozo-bp-5003-a-estufa-de-cuarzo-1200w" } ],
+    "wMin": 400, "wTyp": 800, "wMax": 1200, "factor": 1, "horas": 3, "dias": 120, "fecha": "2026-11-30",
     "compra": "estufa eléctrica halógena bajo consumo",
-    "intro": "Las estufas eléctricas de barras, de cuarzo o halógenas, calientan por radiación lo que tienen delante. Cada barra suele ser de 400 W, así que según las que enciendas el consumo es de 400, 800 o 1.200 W, sin termostato que las haga parar.",
+    "intro": "Las estufas eléctricas de barras, de cuarzo o halógenas, calientan por radiación lo que tienen delante. Cada barra suele tener entre 400 y 600 W, así que según el modelo y las que enciendas el consumo va de 400 a 1.200 W, casi siempre sin termostato que las haga parar.",
     "factores": [
-      "El número de barras encendidas: cada una suma unos 400 W.",
+      "El número de barras encendidas: cada una suma entre 400 y 600 W, según el modelo.",
       "El tiempo de uso, porque mientras está encendida consume toda su potencia sin pausas.",
       "La distancia: calienta bien a quien está enfrente y muy poco el resto de la habitación."
     ],
@@ -722,7 +726,7 @@
       "Apágala al salir de la habitación: no acumula calor, así que no hay nada que aprovechar al dejarla encendida."
     ],
     "faq": [
-      { "q": "¿Cuánto gasta una estufa eléctrica por hora?", "a": "Depende de las barras encendidas: con una barra de 400 W consume 0,4 kWh por hora, con dos 0,8 kWh y con tres 1,2 kWh. Multiplica los kWh por tu precio de la luz para obtener el coste." },
+      { "q": "¿Cuánto gasta una estufa eléctrica por hora?", "a": "Depende del modelo y de las barras encendidas: en uno con barras de 400 W son 0,4 kWh por hora con una, 0,8 kWh con dos y 1,2 kWh con tres. Multiplica los kWh por tu precio de la luz para obtener el coste." },
       { "q": "¿Qué gasta más, una estufa eléctrica o un radiador de aceite?", "a": "A plena potencia suele gastar más el radiador de aceite, que tiene entre 1.000 y 2.500 W frente a los 400 a 1.200 W de una estufa de barras. Pero el radiador lleva termostato y calienta toda la habitación, mientras que la estufa solo calienta lo que tiene delante." }
     ]
   },
@@ -930,6 +934,7 @@
   },
   {
     "slug": "bomba-de-calor",
+    "extra": [ { "t": "El SCOP, en kWh: cuánto cambia de un equipo a otro", "p": "El SCOP es el calor que entrega el equipo en una temporada por cada kWh eléctrico. Si tu habitación necesita 1.000 kWh de calor en el invierno, una estufa o un radiador gastan 1.000 kWh. Un split con SCOP 3,4, el mínimo de la clase A, gasta unos 294 kWh; con SCOP 4, el mínimo de A+, 250 kWh; y con 5,1, el mínimo de A+++, unos 196 kWh. El salto grande está en pasar de resistencia a bomba de calor; entre clases la diferencia es menor." }, { "t": "Qué pasa cuando hace mucho frío", "p": "El rendimiento baja cuanto mayor es la diferencia entre la temperatura de casa y la de la calle. Bosch indica que sus equipos trabajan hasta 15 grados bajo cero en el exterior, pero eso no quiere decir que rindan igual que en un día templado. El SCOP de referencia se calcula para una temporada de clima medio; si vives en una zona fría, espera un resultado peor, y mejor si tu invierno es suave." }, { "t": "A qué temperatura ponerla", "p": "El IDAE considera suficientes 21 grados en casa con ropa adecuada, y calcula que un grado de variación supone alrededor de un 7 % en climatización. Con el uso habitual de esta página, 2,7 kWh al día, bajar de 22 a 21 grados ahorraría cerca de 0,19 kWh diarios, unos 23 kWh en los 120 días de temporada." } ], "fuentes": [ { "t": "Reglamento 626/2011, anexo II: clases según SEER y SCOP (en inglés)", "u": "https://www.legislation.gov.uk/eur/2011/626/annex/II" }, { "t": "IDAE: recomendaciones de ahorro en el hogar", "u": "https://www.idae.es/ahorra-energia/recomendaciones-para-el-ahorro-energetico-en-hogares" }, { "t": "Bosch: calefacción con aire acondicionado", "u": "https://www.bosch-homecomfort.com/es/es/conocimiento/aire-acondicionado/aire-acondicionado-calor/" }, { "t": "OCU: calefacción con bomba de calor", "u": "https://www.ocu.org/vivienda-y-energia/aire-acondicionado/noticias/bomba-calor-calefaccion" } ],
     "art": "una",
     "nombre": "bomba de calor",
     "cat": "climatizacion",
@@ -941,7 +946,7 @@
     "factor": 0.6,
     "horas": 5,
     "dias": 120,
-    "fecha": "2026-11-22",
+    "fecha": "2026-11-30",
     "compra": "aire acondicionado con bomba de calor inverter",
     "intro": "Una bomba de calor aire-aire, el split de aire acondicionado puesto en modo calor, absorbe entre 300 y 1.500 W eléctricos en un equipo doméstico de 2,5 a 3,5 kW. Por cada kWh de electricidad entrega entre 2 y 4 kWh de calor, porque lo toma del aire exterior en lugar de fabricarlo con una resistencia. Esta página trata los splits de pared; la aerotermia que calienta radiadores o suelo radiante es otro equipo, más grande.",
     "factores": [
@@ -1028,20 +1033,21 @@
   },
   {
     "slug": "almohadilla-electrica", "art": "una", "nombre": "almohadilla eléctrica", "cat": "climatizacion", "modo": "potencia",
+    "extra": [ { "t": "El apagado a los 90 minutos le pone techo al gasto", "p": "En las almohadillas de Beurer, por ejemplo, el calor se corta a los 90 minutos aproximadamente y el indicador parpadea; para seguir hay que apagarla y volver a encenderla. Con 100 W, una sesión completa no puede pasar de 0,15 kWh, y con 40 W se queda en 0,06 kWh. Dos sesiones al día durante todo un mes, con el modelo de 100 W y sin pausas del regulador, serían como mucho 9 kWh." }, { "t": "Por qué no conviene doblarla", "p": "El fabricante avisa de que en los pliegues sube la temperatura y puede saltar la protección contra el sobrecalentamiento, que desconecta el aparato. Colócala plana y sin arrugas. Para usos largos recomienda el nivel más bajo, que además es el que menos consume. La OCU pide supervisión y sesiones cortas en niños, personas mayores o con poca sensibilidad al calor." }, { "t": "Cuándo elegir almohadilla y cuándo manta", "p": "La almohadilla anatómica, de 40 a 100 W según la OCU, calienta una zona concreta: lumbares, cuello o vientre. Para estar tapado en el sofá hace falta una manta de sofá, de 60 a 120 W, y para templar la cama, una manta de cama, de 80 a 150 W. Usar la almohadilla para calentar la cama funciona mal: cubre poca superficie y muchas se apagan solas." } ], "fuentes": [ { "t": "OCU: mantas eléctricas, cómo elegirlas y usarlas", "u": "https://www.ocu.org/vivienda-y-energia/equipamiento-hogar/informe/mantas-electricas" }, { "t": "Beurer: almohadillas eléctricas, preguntas frecuentes", "u": "https://www.beurer.com/es/c/0020101/" } ],
     "emoji": "🩹",
-    "wMin": 50, "wTyp": 100, "wMax": 100, "factor": 0.7, "horas": 1.5, "dias": 150,
-    "fecha": "2026-11-29",
+    "wMin": 40, "wTyp": 80, "wMax": 100, "factor": 0.7, "horas": 1.5, "dias": 150,
+    "fecha": "2026-11-30",
     "compra": "almohadilla eléctrica con apagado automático",
-    "intro": "Una almohadilla eléctrica o térmica para espalda, cuello o vientre tiene entre 50 y 100 W de potencia, y la gran mayoría de modelos corrientes se queda en 100 W. Casi todas se apagan solas a los 90 minutos, así que una sesión completa consume como mucho 0,15 kWh, menos que encender un secador de pelo cinco minutos.",
+    "intro": "Una almohadilla eléctrica o térmica para espalda, cuello o vientre tiene entre 40 y 100 W de potencia. Muchos modelos se apagan solos a los 90 minutos, así que una sesión completa consume como mucho 0,15 kWh, lo mismo que un secador de pelo de 1.800 W durante cinco minutos.",
     "factores": [
       "El nivel de temperatura: en el máximo la resistencia trabaja casi sin pausa y en los niveles bajos el regulador la va cortando, por eso la carga media queda por debajo de la potencia nominal.",
       "La duración de cada sesión: con el apagado automático a los 90 minutos el gasto por uso tiene un techo, pero volver a encenderla justo después lo duplica.",
-      "El tamaño: las almohadillas pequeñas de cuello o lumbares rondan los 50 o 60 W y las grandes para toda la espalda llegan a 100 W."
+      "El tamaño: la OCU sitúa las almohadillas anatómicas entre 40 y 100 W, y lo normal es que las más grandes estén en la parte alta."
     ],
     "consejos": [
       "Empieza en el nivel alto unos minutos y baja al medio o al bajo: el calor se nota igual y la resistencia trabaja menos tiempo.",
-      "Tápala con una manta o úsala sentado en el sofá con ropa encima; así retiene el calor y no hace falta subir el nivel.",
-      "Si solo quieres calentar la cama, enciéndela 15 o 20 minutos antes de acostarte y apágala al meterte, en lugar de dejarla toda la noche."
+      "Colócala plana, sin pliegues y bien pegada a la zona; si queda hueco, el calor se pierde y acabas subiendo el nivel.",
+      "No la vuelvas a encender por costumbre al saltar el apagado automático: cada reinicio es otra sesión completa."
     ],
     "faq": [
       {
@@ -1050,7 +1056,7 @@
       },
       {
         "q": "¿Gasta más una almohadilla eléctrica o una manta eléctrica?",
-        "a": "Suelen tener potencias parecidas, de 50 a 150 W en las mantas y de 50 a 100 W en las almohadillas. La diferencia está en el uso: la almohadilla se usa en sesiones cortas que se cortan solas a los 90 minutos, mientras que la manta se deja muchas veces encendida más tiempo para calentar la cama."
+        "a": "Suelen tener potencias parecidas, de 60 a 150 W en las mantas y de 40 a 100 W en las almohadillas. La diferencia está en el uso: la almohadilla se usa en sesiones cortas que en muchos modelos se cortan solas a los 90 minutos, mientras que la manta se deja muchas veces encendida más tiempo para calentar la cama."
       }
     ]
   },
