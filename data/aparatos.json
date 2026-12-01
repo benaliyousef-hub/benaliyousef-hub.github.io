@@ -468,24 +468,28 @@
   },
   {
     "slug": "televisor", "art": "un", "nombre": "televisor", "cat": "electronica", "modo": "potencia",
-    "wMin": 50, "wTyp": 100, "wMax": 200, "factor": 1, "horas": 4, "dias": 365, "fecha": "2026-11-18",
+    "wMin": 30, "wTyp": 80, "wMax": 170, "factor": 1, "horas": 4, "dias": 365, "fecha": "2026-12-01",
+    "extra": [ { "t": "Una de 65 pulgadas clase E frente a una de 55 clase G", "p": "En dos fichas europeas de Samsung, una tele de 65 pulgadas de clase E declara 69 W en imagen normal (SDR) y una de 55 pulgadas de clase G declara 80 W. Con cuatro horas diarias son unos 101 y 117 kWh al año: la grande gasta 16 kWh menos. Pero en HDR la de 65 sube a 161 W y la de 55 a 121 W. Si una de esas cuatro horas es HDR, el gasto diario queda casi igual, 0,37 y 0,36 kWh. Con dos horas de HDR gana la de 55: 0,40 frente a 0,46 kWh. Para decidir bien hay que saber cuánto HDR se ve en casa; la letra principal solo habla de SDR." }, { "t": "Los dos números de la etiqueta ya son los vatios", "p": "La etiqueta de las teles da el consumo en kWh por cada 1.000 horas, una vez para SDR y otra para HDR, cada una con su letra. El truco es que 80 kWh por 1.000 horas equivalen a una media de 80 W, así que puedes escribir ese número tal cual en la calculadora. La letra, en cambio, pone en relación los vatios con la superficie de la pantalla: dos teles con la misma letra y distinto tamaño no gastan lo mismo. Y todo se mide en la configuración normal, la que el fabricante recomienda en el menú inicial. Si eliges otra que consume más, la norma obliga a que la tele avise y pida confirmación." }, { "t": "Dormirse con la tele puesta", "p": "Los modelos de tele que llegan al mercado de la UE desde marzo de 2021 tienen que salir de fábrica con un apagado automático: si nadie toca el mando, pasan a espera en un máximo de cuatro horas, con un aviso previo de al menos 20 segundos. Con sensor de presencia, el plazo baja a una hora. Con 80 W, quedarse dormido y agotar las cuatro horas cuesta 0,32 kWh; si pasa una noche por semana, son unos 17 kWh al año. Un temporizador de 30 minutos lo dejaría en unos 2 kWh. Antes de desactivar ese apagado porque corta una serie larga, recuerda que el aviso permite aplazarlo." } ],
+    "fuentes": [ { "t": "Reglamento (UE) 2019/2013: etiqueta energética de las pantallas (BOE, en español)", "u": "https://boe.es/doue/2019/315/L00001-00028.pdf" }, { "t": "Reglamento (UE) 2019/2021: diseño ecológico, modo de espera y apagado automático (BOE, en español)", "u": "https://www.boe.es/doue/2019/315/L00241-00266.pdf" }, { "t": "Samsung: ficha europea de un televisor de 55 pulgadas, UE55DU7192U", "u": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-ue55du7192uxxh-productfiche.pdf" }, { "t": "Samsung: ficha europea de un televisor de 65 pulgadas, QE65QE1DAU", "u": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-qe65qe1dauxxh-productfiche.pdf" } ],
     "compra": "televisor 55 pulgadas eficiente",
-    "intro": "Un televisor LED actual consume entre 50 y 200 vatios (W) según el tamaño, la tecnología del panel y el brillo. Uno de 55 pulgadas se mueve en torno a 100 W con contenido normal y bastante más con HDR.",
+    "intro": "Un televisor LED consume desde unos 30 vatios (W) en 32 pulgadas hasta unos 170 W en 85, con imagen normal. Uno de 55 pulgadas ronda los 80 W. Con contenido HDR la cifra sube: en los modelos consultados, entre un 30 y un 130 % más.",
     "factores": [
-      "El tamaño de la pantalla: el consumo crece con la superficie.",
-      "El brillo y el modo de imagen; los modos vívidos y el HDR disparan el gasto.",
-      "Las horas que pasa encendido, incluidas las que nadie lo mira."
+      "La superficie de la pantalla: de 55 a 75 pulgadas, en una misma gama de Samsung, se pasa de 80 a 139 W.",
+      "El HDR: un mismo televisor de 65 pulgadas puede ir de 69 W en imagen normal a 161 W.",
+      "El modo de imagen elegido: la etiqueta solo vale para la configuración normal.",
+      "El control automático de brillo, si lo tiene, que reduce la luz de la pantalla cuando la sala está a oscuras."
     ],
     "consejos": [
-      "Usa el modo de imagen estándar o eco y activa el sensor de luz ambiente.",
-      "Programa el apagado automático por inactividad.",
-      "No lo dejes encendido de fondo: es de los pocos gastos que se eliminan sin perder nada."
+      "En el menú inicial elige el modo de casa, no el de tienda ni el vívido, y deja activado el control automático de brillo.",
+      "Mantén el apagado automático y añade el temporizador si sueles dormirte viéndola.",
+      "Para oír música o la radio usa un altavoz: no hace falta encender una pantalla de 80 W.",
+      "Si no usas el encendido desde el móvil o la red, desactívalo: la espera conectada puede gastar cuatro veces lo que la normal."
     ],
     "faq": [
-      { "q": "¿Cuántos vatios consume un televisor LED según las pulgadas?", "a": "Como referencia, con brillo normal: uno de 32 pulgadas, unos 30 a 40 W; de 43 pulgadas, unos 50 a 60 W; de 55 pulgadas, unos 80 a 100 W; y de 65 pulgadas, unos 110 a 150 W. El dato exacto de tu modelo aparece en la etiqueta energética como consumo en modo encendido." },
-      { "q": "¿Cuántos kWh gasta una tele encendida 4 horas al día?", "a": "Una tele de 100 W encendida 4 horas gasta 0,4 kWh al día, unos 12 kWh al mes y cerca de 146 kWh al año. Una de 50 W gasta justo la mitad." },
-      { "q": "¿Cuánto gasta el televisor en standby?", "a": "Los modelos actuales, alrededor de 0,5 W, es decir, unos 4 kWh al año. Puede ser bastante más si dejas activado el encendido rápido o la conexión permanente a la red." },
-      { "q": "¿Gasta más un OLED que un LED?", "a": "Depende de la imagen. El OLED consume menos en escenas oscuras y más en las muy claras; a igual tamaño, las cifras medias son parecidas." }
+      { "q": "¿Cuántos vatios consume un televisor según las pulgadas?", "a": "En fichas europeas de varios modelos de Samsung, con imagen normal (SDR): 27 a 33 W en 32 pulgadas, 53 W en 43, 80 W en 55, de 69 a 110 W en 65, 139 W en 75 y 166 W en 85. En 65 pulgadas hay 41 W de diferencia entre dos modelos del mismo tamaño, así que las pulgadas orientan, pero no sustituyen a la etiqueta." },
+      { "q": "¿Cuántos kWh gasta una tele encendida 4 horas al día?", "a": "Con 80 W, 0,32 kWh al día, unos 10 kWh al mes y 117 kWh al año. Una de 32 pulgadas de 30 W se queda en unos 44 kWh al año, y una de 85 pulgadas de 166 W llega a unos 242 kWh." },
+      { "q": "¿Cuánto gasta el televisor en standby?", "a": "El límite europeo es de 0,5 W en espera normal y 2 W en espera conectada a la red, con margen extra si hay funciones como el sensor de presencia. Con 20 horas diarias en espera, y sin contar ese margen, son como mucho unos 4 kWh al año en el primer caso y 15 en el segundo." },
+      { "q": "¿Gasta más un OLED que un LED?", "a": "Depende de la imagen: en un OLED cada píxel emite su propia luz y las escenas oscuras consumen menos que las claras. Por eso conviene comparar las dos cifras de la etiqueta, SDR y HDR, entre los modelos concretos que estés mirando, y no la tecnología en general." }
     ]
   },
   {
