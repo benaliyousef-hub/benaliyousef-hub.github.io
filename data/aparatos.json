@@ -347,23 +347,27 @@
   },
   {
     "slug": "tostadora", "art": "una", "nombre": "tostadora", "cat": "cocina", "modo": "potencia",
-    "wMin": 700, "wTyp": 900, "wMax": 1500, "factor": 1, "horas": 0.08, "dias": 365, "fecha": "2026-11-21",
+    "wMin": 700, "wTyp": 900, "wMax": 2000, "factor": 1, "horas": 0.08, "dias": 365, "fecha": "2026-12-02",
+    "extra": [ { "t": "Dos ranuras o cuatro: 950 frente a 2.000 W", "p": "En las fichas de Smeg, la tostadora de dos ranuras de una misma línea declara 950 W y la de cuatro, 2.000 W. Si cada mañana tuestas dos rebanadas durante cuatro minutos, la pequeña gasta unos 0,063 kWh y la grande, con todas las ranuras encendidas, unos 0,133 kWh: al año, unos 23 frente a 49 kWh. La de cuatro tiene dos paneles de control independientes, así que puedes encender solo una pareja de ranuras; la ficha no detalla la potencia de cada lado, pero así no calientas ranuras vacías. Si en casa casi nunca se tuestan más de dos rebanadas a la vez, la de dos ranuras basta." }, { "t": "El ejemplo de la OCU, paso a paso", "p": "La OCU pone el caso de una tostadora de 800 W que tarda unos cinco minutos. Cinco minutos son 0,083 horas; multiplicadas por 800 W dan unos 67 Wh, es decir, 0,067 kWh por tanda. La guía escribe W, pero se refiere a vatios hora. Una tanda diaria durante todo el año suma unos 24 kWh. En los modelos de dos ranuras sin control por ranura, tostar una sola rebanada gasta lo mismo que tostar dos, porque se calientan ambas: esa rebanada sale al doble de consumo. Por eso compensa llenar las ranuras en lugar de hacer dos tandas de una." }, { "t": "Descongelar, recalentar, bagel y rejilla: qué suma", "p": "Cada minuto extra cuenta en proporción: a 950 W, un minuto son unos 16 Wh. Un programa de descongelar tuesta el pan congelado en un solo ciclo, pero más largo, así que gasta algo más que una tanda normal. El recalentar de modelos como los de Smeg sirve para templar una tostada fría o terminar una que salió clara, sin repetir un ciclo completo. La función bagel dora solo una cara de la rebanada. Y la rejilla para panecillos, integrada o de quita y pon, permite calentar un croissant sin encender el horno, que antes tiene que calentar todo su interior." } ],
+    "fuentes": [ { "t": "OCU: cómo elegir una tostadora", "u": "https://www.ocu.org/electrodomesticos/pequenos-electrodomesticos/guia-de-compra/guia-compra-tostadoras" }, { "t": "OCU: así analizamos las tostadoras", "u": "https://www.ocu.org/electrodomesticos/pequenos-electrodomesticos/asi-analizamos/asi-analizamos-tostadoras" }, { "t": "Smeg: ficha de la tostadora de dos ranuras TSF01", "u": "https://www.smeg.com/es/producto/TSF01BLEU" }, { "t": "Smeg: ficha de la tostadora de cuatro ranuras TSF03", "u": "https://www.smeg.com/es/producto/TSF03BLEU" } ],
     "compra": "tostadora 2 ranuras",
-    "intro": "Una tostadora consume entre 700 y 1.500 W durante los dos o tres minutos que tarda cada tanda. Usada a diario, apenas llega a unos pocos kWh en todo el año.",
+    "intro": "Una tostadora de dos ranuras suele tener entre 800 y 1.000 W; las de cuatro ranuras o doble ranura larga llegan a 1.500 o 2.000 W. Cada tanda dura entre tres y cinco minutos, así que el gasto de unas tostadas se mide en decenas de vatios hora.",
     "factores": [
-      "El número de tandas al día y el nivel de tostado.",
-      "El tamaño: las de cuatro ranuras o ranura larga tienen más potencia.",
-      "Usarla para una sola rebanada en modelos que calientan todas las ranuras."
+      "Cuántas ranuras se calientan: una de cuatro con todas encendidas puede doblar la potencia de una de dos.",
+      "La duración del ciclo: el nivel de tostado y el programa de descongelar alargan cada tanda.",
+      "Tostar una sola rebanada en un modelo que calienta todas las ranuras."
     ],
     "consejos": [
-      "Tuesta las rebanadas seguidas: la segunda tanda aprovecha el calor de la primera.",
-      "No uses el horno o el grill para tostar pan; gastan varias veces más.",
-      "Vacía la bandeja de migas para que caliente de forma uniforme."
+      "Llena las ranuras: en una tostadora de dos, una rebanada sola gasta lo mismo que dos.",
+      "Si la tuya es de cuatro ranuras con mandos independientes, enciende solo el lado que vayas a usar.",
+      "Para calentar un croissant o un panecillo, usa la rejilla de la tostadora antes que el horno.",
+      "Si el pan se atasca, desenchúfala antes de intentar sacarlo, como recuerda la OCU."
     ],
     "faq": [
-      { "q": "¿Cuántos vatios consume una tostadora?", "a": "Entre 700 y 1.500 W. Las de dos ranuras más habituales rondan los 800 a 1.000 W. Unas tostadas de 3 minutos en una tostadora de 900 W gastan unos 0,045 kWh." },
-      { "q": "¿Cuánto cuesta hacer unas tostadas?", "a": "Una tanda de tres minutos con una tostadora de 900 W son unos 0,045 kWh: menos de un céntimo." },
-      { "q": "¿Gasta menos una sartén que la tostadora?", "a": "No. Calentar una zona de la placa y la sartén para dos rebanadas consume más que la tostadora, que concentra el calor en el pan." }
+      { "q": "¿Cuántos vatios consume una tostadora?", "a": "Las de dos ranuras suelen moverse entre 800 y 1.000 W, y la OCU considera aceptable una potencia a partir de 800 W. Las de cuatro ranuras o doble ranura larga llegan a 1.500 W o más: en la gama de Smeg, la de dos ranuras declara 950 W y la de cuatro, 2.000 W." },
+      { "q": "¿Cuántos kWh gasta hacer unas tostadas?", "a": "Con 900 W y cuatro minutos, unos 0,06 kWh. El ejemplo de la OCU, 800 W durante cinco minutos, da unos 0,067 kWh. Una de cuatro ranuras a 2.000 W con todas encendidas gasta más del doble en el mismo tiempo." },
+      { "q": "¿Gasta electricidad enchufada sin usar?", "a": "Depende del modelo. Las fichas de Smeg indican 0 W con el aparato apagado, y la OCU mide en sus análisis el consumo con la tostadora enchufada sin usar, porque no todos los modelos se comportan igual." },
+      { "q": "¿Es mejor tostar el pan en el horno o en la sartén?", "a": "Para unas pocas rebanadas, no. El horno tiene que calentar todo su interior antes de tostar, mientras que la tostadora concentra el calor en el pan. La OCU considera el grill y la sartén opciones menos eficientes o más incómodas." }
     ]
   },
   {
