@@ -922,22 +922,27 @@
   {
     "slug": "ventilador-de-techo", "art": "un", "nombre": "ventilador de techo", "cat": "climatizacion", "modo": "potencia",
     "emoji": "🌀",
-    "wMin": 15, "wTyp": 40, "wMax": 75, "factor": 1, "horas": 8, "dias": 100, "fecha": "2026-11-21",
+    "wMin": 15, "wTyp": 40, "wMax": 75, "factor": 1, "horas": 8, "dias": 100, "fecha": "2026-12-03",
+    "extra": [ { "t": "Motor AC frente a DC: dos fichas con el mismo caudal", "p": "Faro publica dos fichas que permiten comparar casi en igualdad. El Eco Indus M, con motor AC, 120 cm y tres velocidades, declara 16, 26 y 68 W y un caudal máximo de 189 m³/min. El Pemba L, con motor DC, 132 cm y seis velocidades, declara de 3 a 32 W y 191 m³/min. A tope mueven prácticamente el mismo aire, pero el DC lo hace con 32 W frente a 68: un 53 % menos. Dicho de otro modo, unos 2,8 m³/min por vatio el AC y casi 6 el DC. La OCU recoge que algunos fabricantes prometen ahorros del 60 al 70 %; en esta pareja, a máxima velocidad, la diferencia es algo menor." }, { "t": "Una noche y un verano, paso a paso", "p": "A máxima velocidad, el Pemba L gasta 32 W por 8 horas, 256 Wh, es decir, 0,256 kWh por noche; el Eco Indus M, 68 W por 8 horas, 0,544 kWh. Para dormir lo habitual es una marcha intermedia: el DC en su tercera velocidad, 9 W, se queda en 0,072 kWh, y el AC en la media, 26 W, en 0,208 kWh. En 100 noches de verano eso suma unos 7 kWh frente a unos 21 kWh. Como referencia, un aire acondicionado de 1.000 W, dentro del rango de 800 a 2.000 W que da la OCU, gastaría 8 kWh en una sola noche de ocho horas si el compresor no parara nunca." }, { "t": "Velocidad, diámetro y altura: dónde se va el consumo", "p": "La potencia crece mucho más deprisa que las revoluciones. En el Pemba L, pasar de 102 a 180 rpm, un 76 % más rápido, multiplica el consumo por más de tres: de 9 a 32 W. En el Eco Indus M, subir de 225 a 322 rpm lo lleva de 26 a 68 W. Por eso la OCU aconseja un ventilador grande girando despacio antes que uno pequeño a tope. Su guía de diámetros: menos de 100 cm hasta 10 m², de 100 a 130 cm entre 10 y 14 m², de 130 a 150 cm entre 14 y 20 m², y más de 150 cm o varios aparatos por encima. Las aspas deben quedar al menos a 2,3 o 2,4 m del suelo." } ],
+    "fuentes": [ { "t": "OCU: cómo elegir el mejor ventilador de techo", "u": "https://www.ocu.org/vivienda-y-energia/aire-acondicionado/informe/ventiladores-techo" }, { "t": "Faro Barcelona: ficha del ventilador Eco Indus M (motor AC, ref. 33005)", "u": "https://faro.es/es/eco-indus-ventilador-de-techo-blanco/" }, { "t": "Faro Barcelona: ficha del ventilador Pemba L (motor DC, ref. 33471N)", "u": "https://faro.es/es/pemba-ventilador-de-techo-blanco-con-motor-dc/" } ],
     "compra": "ventilador de techo motor DC bajo consumo",
-    "intro": "Un ventilador de techo consume entre 15 y 75 W según el motor y la velocidad. Los modelos con motor de corriente continua (DC) se quedan en 15 a 35 W, y los de motor clásico de alterna (AC) suelen ir de 50 a 75 W. Incluso en la velocidad máxima gasta decenas de veces menos que un aire acondicionado.",
+    "intro": "La OCU sitúa el consumo de un ventilador de techo moderno entre 30 y 80 W, y en las velocidades bajas puede quedarse por debajo de 10 W. Las fichas de Faro lo muestran bien: un modelo con motor DC de 132 cm va de 3 a 32 W y uno con motor AC de 120 cm, de 16 a 68 W, moviendo casi el mismo aire a máxima velocidad. Por eso el tipo de motor y la marcha elegida pesan más que cualquier otra cosa en la factura.",
     "factores": [
-      "El tipo de motor: un motor DC gasta aproximadamente la mitad que uno AC moviendo el mismo aire.",
-      "La velocidad elegida: en la posición más baja el consumo puede bajar a la mitad o menos que en la más alta.",
-      "La luz integrada: si lleva lámpara, súmala; con LED son unos 15 a 25 W más, con bombillas antiguas bastante más."
+      "El tipo de motor: con caudales máximos casi iguales, el DC de Faro declara 32 W a tope y el AC, 68 W.",
+      "La velocidad: el consumo sube mucho más deprisa que las revoluciones, así que las marchas altas son las que más gastan.",
+      "Un diámetro escaso para la estancia, que obliga a usar velocidades altas para notar el aire.",
+      "La luz integrada: si lleva lámpara, su potencia se suma a la del motor mientras esté encendida."
     ],
     "consejos": [
-      "Elige un modelo con motor DC si vas a usarlo muchas horas: consume menos y suele ser más silencioso.",
-      "En verano, haz que gire en el sentido que empuja el aire hacia abajo; en invierno, invierte el giro a baja velocidad para bajar el aire caliente que se acumula en el techo.",
-      "Úsalo junto al aire acondicionado: la sensación de frescor permite subir el termostato uno o dos grados, que es donde está el ahorro de verdad."
+      "Al comparar modelos, mira en la ficha los vatios de cada velocidad y no solo el máximo: en un DC las marchas intermedias rondan los 10 W.",
+      "En verano, que gire en sentido antihorario visto desde abajo para empujar el aire hacia ti; en invierno, en sentido horario y a baja velocidad, para bajar el aire caliente que se acumula en el techo.",
+      "Combínalo con el aire acondicionado: la corriente de aire permite poner el termostato algo más alto, y ahí se ahorra mucho más que lo que gasta el ventilador.",
+      "Apágalo al salir de la habitación: no enfría el aire, solo refresca a quien está debajo."
     ],
     "faq": [
-      { "q": "¿Cuánto gasta un ventilador de techo encendido toda la noche?", "a": "Ocho horas con un ventilador de techo de 40 W son 0,32 kWh. Con un modelo DC de 20 W, la mitad: 0,16 kWh por noche." },
-      { "q": "¿Gasta más un ventilador de techo o un aire acondicionado?", "a": "El aire acondicionado, con mucha diferencia. Un split corriente consume alrededor de 1.000 W cuando enfría y un ventilador de techo unos 40 W, es decir, unas 25 veces menos. El ventilador no baja la temperatura, pero refresca a quien está debajo." }
+      { "q": "¿Cuánto gasta un ventilador de techo encendido toda la noche?", "a": "Ocho horas a 40 W son 0,32 kWh. Un modelo DC en velocidad intermedia, entre 9 y 14 W según la ficha de Faro, se queda entre 0,07 y 0,11 kWh por noche." },
+      { "q": "¿Gasta más un ventilador de techo o un aire acondicionado?", "a": "El aire acondicionado, con mucha diferencia. La OCU da entre 800 y 2.000 W para el aire y entre 30 y 80 W para el ventilador de techo: con 1.000 W frente a 40 W, unas 25 veces menos. El ventilador no baja la temperatura, pero refresca a quien está debajo." },
+      { "q": "¿Sirve de algo en invierno?", "a": "Sí, si tiene función inversa. Girando en sentido horario a baja velocidad reparte el aire caliente que la calefacción acumula junto al techo. En la marcha mínima de un DC como el Pemba L son 3 W, 0,024 kWh en ocho horas. No calienta por sí mismo." }
     ]
   },
   {
