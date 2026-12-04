@@ -83,23 +83,27 @@
   },
   {
     "slug": "deshumidificador", "art": "un", "nombre": "deshumidificador", "cat": "climatizacion", "modo": "potencia",
-    "wMin": 200, "wTyp": 350, "wMax": 700, "factor": 0.7, "horas": 8, "dias": 150, "fecha": "2026-11-21",
+    "wMin": 200, "wTyp": 350, "wMax": 700, "factor": 0.7, "horas": 8, "dias": 150, "fecha": "2026-12-04",
+    "extra": [ { "t": "Litros por kWh: dos fichas de compresor comparadas", "p": "La potencia sola no dice si un deshumidificador es eficiente; hay que ponerla al lado de los litros que saca. De'Longhi declara para el DEX212SF 285 W y 12 litros en 24 horas, y para el DDSX225 490 W y 25 litros, ambos medidos a unos 30 °C y 80 % de humedad. Funcionando un día entero, el primero gastaría 0,285 × 24 = 6,84 kWh y el segundo 0,49 × 24 = 11,76 kWh. Eso da unos 1,75 litros por kWh en el pequeño y unos 2,13 en el grande: el modelo de más vatios extrae más agua por cada kWh. Comparar así, litros entre kWh, es más útil que fijarse solo en quién tiene menos vatios." }, { "t": "Ojo con los litros de la caja: en invierno saca menos", "p": "Los litros por día de las fichas se miden en un ambiente cálido y muy húmedo, del orden de 30 °C y 80 %. La OCU probó sus modelos a 18 °C y 80 %, que considera la situación más habitual en casa, y ahí los mejores grandes extrajeron unos 12 litros diarios, los pequeños hasta 9 y el peor apenas 5. En la práctica, en una casa fresca el aparato sacará bastante menos agua que lo anunciado y el compresor tardará más en llegar a la humedad fijada, así que sumará más horas de trabajo. Por eso, para calcular el gasto conviene partir de los vatios y de las horas reales, no de los litros de la etiqueta." }, { "t": "Un invierno en un dormitorio, paso a paso", "p": "Supongamos un modelo como el DEX212SF, de 285 W, en un dormitorio de unos 20 m², encendido 8 horas con el compresor activo el 70 % del tiempo: 0,285 × 8 × 0,7 = 1,6 kWh al día. En 150 días de otoño e invierno suman unos 239 kWh. Con uno de 490 W y el mismo patrón saldrían 2,74 kWh al día y unos 412 kWh en la temporada, aunque en la realidad, al secar más deprisa, pararía antes y la diferencia sería menor. La OCU recomienda para 20 a 25 m² una capacidad inferior a 16 litros diarios; comprar uno mucho mayor para una habitación pequeña no suele compensar." } ],
+    "fuentes": [ { "t": "OCU: mejores deshumidificadores (pruebas de 23 modelos a 18 °C y 80 % de humedad)", "u": "https://www.ocu.org/vivienda-y-energia/equipamiento-hogar/informe/mejores-deshumidificadores" }, { "t": "OCU: deshumidificadores, cómo elegir bien", "u": "https://www.ocu.org/vivienda-y-energia/equipamiento-hogar/informe/deshumidificadores-elegir" }, { "t": "De'Longhi: ficha del deshumidificador Tasciugo AriaDry Multi DEX212SF", "u": "https://www.delonghi.com/en-ie/p/tasciugo-ariadry-multi-tasciugo-ariadry-multi-dehumidifier-dex212sf/DEX212SF.html?pid=0148512205" }, { "t": "De'Longhi: ficha del deshumidificador Tasciugo AriaDry Multi DDSX225", "u": "https://www.delonghi.com/es-es/p/tasciugo-ariadry-multi-deshumidificador-multiusos-tasciugo-ariadry-ddsx225/DDSX225.html?pid=0148525201" } ],
     "compra": "deshumidificador bajo consumo",
-    "intro": "Un deshumidificador de compresor para casa consume entre 200 y 700 W según los litros que extrae al día. Lleva un sensor de humedad que para el compresor al llegar al nivel marcado, así que no trabaja todas las horas que está enchufado.",
+    "intro": "Un deshumidificador de compresor para casa consume entre 200 y 700 W según su tamaño. Las fichas de De'Longhi sirven de referencia: un modelo de 12 litros diarios declara 285 W y uno de 25 litros, 490 W. Su humidistato para el compresor al llegar a la humedad fijada, así que no gasta toda la potencia durante todas las horas que está enchufado.",
     "factores": [
-      "La capacidad del equipo, medida en litros de agua extraídos al día.",
-      "La humedad de la casa y el nivel que le pidas: bajar del 50 % cuesta mucho más.",
-      "La temperatura: en estancias frías los modelos de compresor rinden peor."
+      "La capacidad: los modelos de más litros diarios tienen más vatios, aunque pueden sacar más agua por cada kWh.",
+      "La temperatura de la casa: los de compresor rinden mejor con calor y humedad alta, y en una estancia fresca extraen menos y trabajan más horas.",
+      "La humedad que le pidas: la OCU sitúa el nivel adecuado entre el 40 y el 60 %, y cuanto más bajo lo fijes, más tiempo funcionará el compresor.",
+      "Las fugas de aire: con puertas o ventanas abiertas intenta secar también el aire que entra de fuera."
     ],
     "consejos": [
-      "Fija el humidistato entre el 50 y el 60 %; por debajo apenas se nota y el gasto se dispara.",
-      "Cierra puertas y ventanas mientras funciona para no secar el aire de la calle.",
-      "Vacía el depósito y limpia el filtro a menudo para que no pierda rendimiento."
+      "Al comparar fichas, divide los litros diarios entre los kWh que gastaría en 24 horas, en lugar de elegir solo por los vatios.",
+      "Elige la capacidad según la estancia: la OCU propone menos de 16 litros diarios para 20 a 25 m² y de 16 a 21 litros para 35 a 40 m².",
+      "En zonas cálidas y húmedas, como la costa mediterránea, encaja mejor uno de compresor; en zonas frías, uno desecante, que rinde mejor a baja temperatura.",
+      "Si puedes, usa el desagüe continuo: el aparato no se detiene por depósito lleno y evitas vaciarlo a mano."
     ],
     "faq": [
-      { "q": "¿Cuánto consume un deshumidificador al día?", "a": "Uno de 350 W encendido 8 horas, con el compresor trabajando alrededor del 70 % del tiempo, gasta unos 2 kWh al día. Si lo dejas funcionando las 24 horas, unos 5,9 kWh. Los pequeños de tipo Peltier, de 20 a 60 W, gastan mucho menos pero también secan mucho menos." },
-      { "q": "¿Sirve un deshumidificador para secar la ropa?", "a": "Sí, y suele gastar menos que una secadora de condensación, aunque tarda más. Funciona mejor en una habitación pequeña y cerrada con la ropa bien tendida." },
-      { "q": "¿Cuántas horas al día hay que tenerlo encendido?", "a": "Las que marque el humidistato. Lo habitual es dejarlo en automático: al principio trabaja muchas horas y después solo arranca cuando la humedad vuelve a subir." }
+      { "q": "¿Cuánto consume un deshumidificador al día?", "a": "Uno de 350 W encendido 8 horas, con el compresor trabajando alrededor del 70 % del tiempo, gasta unos 2 kWh al día. Funcionando las 24 horas con ese mismo reparto, unos 5,9 kWh. Un modelo de 285 W como el DEX212SF se queda en 1,6 kWh en las mismas 8 horas." },
+      { "q": "¿Sirve un deshumidificador para secar la ropa?", "a": "Algunos modelos tienen un modo específico para ropa, como el DDSX225 de De'Longhi. El gasto depende de las horas: a 490 W, cuatro horas seguidas son casi 2 kWh. Funciona mejor en una habitación pequeña y cerrada. La OCU, de todos modos, aconseja tender la ropa fuera de casa siempre que se pueda para no añadir humedad." },
+      { "q": "¿Cuántas horas al día hay que tenerlo encendido?", "a": "Las que marque el humidistato. Lo habitual es dejarlo en automático: al principio trabaja muchas horas y después solo arranca cuando la humedad vuelve a subir por encima del nivel fijado." }
     ]
   },
   {
