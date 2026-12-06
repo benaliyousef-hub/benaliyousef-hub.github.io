@@ -330,23 +330,28 @@
   },
   {
     "slug": "hervidor-de-agua", "art": "un", "nombre": "hervidor de agua", "cat": "cocina", "modo": "potencia",
-    "wMin": 1500, "wTyp": 2200, "wMax": 3000, "factor": 1, "horas": 0.1, "dias": 365, "fecha": "2026-11-21",
+    "wMin": 1500, "wTyp": 2200, "wMax": 2400, "factor": 1, "horas": 0.1, "dias": 365, "fecha": "2026-12-06",
+    "extra": [ { "t": "Cuánta energía pide cada cantidad de agua", "p": "Subir un litro de agua de 15 a 100 °C exige unos 356 kJ: 4,18 kJ por kilo y grado multiplicado por 85 grados. Pasado a electricidad son 0,099 kWh, y como parte del calor se va en la jarra y el aire, en la práctica conviene contar unos 0,11 kWh por litro. Con esa regla, una taza de 250 ml, que es el mínimo que marca por ejemplo el Bosch TWK3A011, ronda 0,03 kWh; el litro, 0,11 kWh; y la jarra llena de 1,7 litros, unos 0,19 kWh. Llenarlo entero para una sola taza gasta así más de seis veces lo necesario." }, { "t": "Un caso calculado: dos tés y un café al día", "p": "Supongamos tres usos diarios de 300 ml, que es el mínimo del Bosch TWK7203. Cada uno pide unos 0,033 kWh, así que el día suma 0,1 kWh y el año, unos 36 kWh. Si en cambio se llena la jarra hasta el litro en cada uso, cada hervida pasa a 0,11 kWh: 0,33 kWh al día y unos 120 kWh al año, más del triple por la misma bebida. Un hervidor de 2.400 W calienta ese litro en unos dos minutos y tres cuartos; uno de 1.500 W tarda unos cuatro minutos y medio, pero ambos gastan casi los mismos kWh." }, { "t": "Selector de temperatura y mantener caliente", "p": "Los modelos con control de temperatura, como el TWK7203 de Bosch con siete niveles entre 70 °C y la ebullición, permiten parar antes. Calentar desde 15 hasta 80 °C son 65 grados en lugar de 85, alrededor de un 24 % menos de energía para un té verde o una infusión. La función de mantener caliente hace lo contrario: ese mismo modelo conserva el agua hasta 30 minutos, y cada reencendido de la resistencia suma consumo. Bosch no publica cuánto gasta esa función, así que si no vas a servir otra taza enseguida, apágala o no la actives." } ],
+    "fuentes": [ { "t": "OCU: hervidor eléctrico, un aparato rápido y económico", "u": "https://www.ocu.org/electrodomesticos/pequenos-electrodomesticos/informe/elegir-hervidor-electrico" }, { "t": "Bosch: ficha del hervidor CompactClass TWK3A011", "u": "https://www.bosch-home.es/es/product/preparacion-alimentos/hervidores-agua/TWK3A011" }, { "t": "Bosch: ficha del hervidor de acero inoxidable TWK7203", "u": "https://www.bosch-home.es/es/product/preparacion-alimentos/hervidores-agua/TWK7203" } ],
     "compra": "hervidor de agua con selector de temperatura",
-    "intro": "Un hervidor eléctrico tiene entre 1.500 y 3.000 W y es la forma más eficiente de calentar agua en casa: casi toda la electricidad va directa al agua. Hervir un litro requiere alrededor de 0,1 kWh.",
+    "intro": "Un hervidor eléctrico de 1,7 litros suele tener entre 2.000 y 2.400 W, y los de un litro o menos, entre 1.500 y 2.000 W. Funciona solo unos minutos y se apaga al hervir, así que el gasto depende sobre todo de cuánta agua calientas: un litro pide alrededor de 0,11 kWh.",
     "factores": [
-      "La cantidad de agua que calientas cada vez.",
-      "Cuántas veces lo usas al día.",
-      "La cal acumulada en la resistencia, que alarga el tiempo de hervido."
+      "Los mililitros que calientas cada vez: el consumo crece en proporción a la cantidad de agua, no a la potencia.",
+      "La temperatura final: parar a 70 u 80 °C ahorra frente a llevarla a ebullición.",
+      "Usar la función de mantener caliente, que vuelve a encender la resistencia.",
+      "La cal acumulada, que según la OCU alarga el calentamiento."
     ],
     "consejos": [
-      "Calienta solo el agua que vayas a usar: hervir el hervidor lleno para una sola taza multiplica el gasto.",
-      "Si tiene selector, usa 80 °C para infusiones que no necesitan agua hirviendo.",
-      "Quita la cal de vez en cuando con vinagre o ácido cítrico."
+      "Llena solo hasta lo que vayas a servir, respetando la marca de mínimo: suele estar entre 250 y 300 ml.",
+      "No recalientes el agua que sobró en la jarra; la OCU aconseja tirarla y hervir solo la necesaria.",
+      "Descalcifícalo cada mes si el agua de tu zona es dura y cada tres meses si es blanda, como indica la OCU.",
+      "No lo uses para calentar leche: la capa que se forma impide que salte el apagado automático."
     ],
     "faq": [
-      { "q": "¿Cuánto gasta un hervidor de agua cada vez que lo usas?", "a": "Llevar a ebullición un litro de agua del grifo pide alrededor de 0,1 kWh. Un hervidor de 2.200 W lo consigue en unos 3 minutos; medio litro gasta aproximadamente la mitad." },
-      { "q": "¿Es más barato hervir agua en el hervidor que en la vitrocerámica?", "a": "Sí. El hervidor aprovecha casi toda la energía, mientras que en una vitrocerámica una parte importante se pierde calentando la placa, el recipiente y el aire." },
-      { "q": "¿Un hervidor de más potencia gasta más?", "a": "No para la misma cantidad de agua. Uno de 3.000 W consume más por segundo pero termina antes, así que los kWh por litro son prácticamente los mismos." }
+      { "q": "¿Cuánto gasta un hervidor de agua cada vez que lo usas?", "a": "Alrededor de 0,11 kWh por litro llevado a ebullición desde agua del grifo. Una taza de 250 ml se queda en unos 0,03 kWh y la jarra llena de 1,7 litros, en unos 0,19 kWh. La OCU da una cifra de orden parecido, de unos 100 vatios hora por uso." },
+      { "q": "¿Es más barato hervir agua en el hervidor que en la vitrocerámica o el microondas?", "a": "Por lo general, sí. La OCU explica que la placa y el microondas tienen una potencia parecida pero tardan más en llevar el agua a ebullición, y considera el hervidor más eficiente que el microondas para este uso." },
+      { "q": "¿Un hervidor de más potencia gasta más?", "a": "No para la misma cantidad de agua. Uno de 2.400 W consume más por segundo pero termina antes que uno de 1.500 W, así que los kWh por litro son prácticamente iguales. La diferencia está en la rapidez y en que no conviene enchufarlo junto a otros aparatos potentes." },
+      { "q": "¿Gasta electricidad si se queda en la base?", "a": "La OCU advierte de que, si la jarra está en la base enchufada, puede consumir un mínimo en espera aunque esté apagado. Las fichas de Bosch consultadas no indican esa cifra, así que lo prudente es desenchufarlo si no lo usas a menudo." }
     ]
   },
   {
